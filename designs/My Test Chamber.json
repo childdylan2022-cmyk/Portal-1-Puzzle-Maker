@@ -1,0 +1,61 @@
+{
+  "name": "My Test Chamber",
+  "pieces": [
+    {
+      "type": "start",
+      "col": 2,
+      "row": 9,
+      "rot": 0
+    },
+    {
+      "type": "wall",
+      "col": 4,
+      "row": 4,
+      "rot": 0
+    },
+    {
+      "type": "metal",
+      "col": 6,
+      "row": 4,
+      "rot": 0
+    },
+    {
+      "type": "cube",
+      "col": 4,
+      "row": 9,
+      "rot": 0
+    },
+    {
+      "type": "button",
+      "col": 7,
+      "row": 9,
+      "rot": 0,
+      "link": 4
+    },
+    {
+      "type": "door",
+      "col": 9,
+      "row": 9,
+      "rot": 0,
+      "id": 4
+    },
+    {
+      "type": "exit",
+      "col": 12,
+      "row": 9,
+      "rot": 0
+    },
+    {
+      "type": "light",
+      "col": 2,
+      "row": 2,
+      "rot": 0
+    },
+    {
+      "type": "light",
+      "col": 13,
+      "row": 2,
+      "rot": 0
+    }
+  ]
+}
