@@ -1,0 +1,53 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Portal 1 Puzzle Maker</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><span class="aperture">A</span><div><strong>PORTAL PUZZLE MAKER</strong><small>test chamber designer for Portal 1</small></div></div>
+  <input id="chamberName" class="name" value="My First Test Chamber" spellcheck="false">
+  <div class="actions">
+    <button id="btnNew" class="btn">New</button>
+    <button id="btnSave" class="btn">Save</button>
+    <button id="btnLoad" class="btn">Load</button>
+    <button id="btnHelp" class="btn">Help</button>
+    <button id="btnTest" class="btn test">▶ TEST CHAMBER</button>
+  </div>
+</header>
+
+<main>
+  <aside class="panel palette">
+    <h2>PUZZLE PIECES</h2>
+    <div id="palette" class="palette-list"></div>
+  </aside>
+
+  <section class="center">
+    <div class="canvas-wrap">
+      <canvas id="grid" width="640" height="480"></canvas>
+      <div class="canvas-label">CLICK TO PLACE · RIGHT-CLICK TO DELETE · SELECT TOOL TO EDIT</div>
+    </div>
+    <div id="status" class="status">Ready.</div>
+  </section>
+
+  <aside class="panel props">
+    <h2>PROPERTIES</h2>
+    <div id="props" class="props-body"><p class="hint">Select a piece with the <b>Select</b> tool to edit it.</p></div>
+  </aside>
+</main>
+
+<div id="modal" class="modal hidden">
+  <div class="modal-card">
+    <button id="modalClose" class="modal-x">×</button>
+    <div id="modalContent"></div>
+  </div>
+</div>
+
+<pre id="logbox" class="logbox hidden"></pre>
+<script src="/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Portal Puzzle Maker — 3D</title>
+<style>
+ html,body{margin:0;height:100%;background:#0b0e14;color:#dfe6f5;font:13px system-ui}
+ #bar{display:flex;gap:8px;align-items:center;padding:8px;background:#121826;border-bottom:1px solid #233047;flex-wrap:wrap}
+ button,select,input{background:#1b2740;color:#dfe6f5;border:1px solid #324467;border-radius:6px;padding:6px 9px}
+ #c{position:absolute;top:46px;left:0;right:0;bottom:0}
+ .hint{opacity:.6;font-size:11px}
+ label{display:flex;gap:4px;align-items:center}
+</style></head>
+<body>
+<div id="bar">
+ <b>PPM 3D</b>
+ <select id="palette">
+  <option value="wall">Wall</option><option value="metal">Metal</option><option value="panel">Panel</option>
+  <option value="button">Button</option><option value="door">Door</option><option value="cube">Cube</option>
+  <option value="fizzler">Fizzler</option><option value="start">Start</option><option value="exit">Exit</option>
+ </select>
+ <button id="add">Add piece</button>
+ <button id="del">Delete selected</button>
+ <label>Snap <input type="checkbox" id="snap" checked> 128</label>
+ <label>Angle snap <input type="checkbox" id="asnap" checked> 15&deg;</label>
+ <button id="resetcam">Reset camera</button>
+ <button id="save">Save</button>
+ <button id="build">TEST CHAMBER (compile)</button>
+ <span style="width:1px;background:#324467;height:20px"></span>
+ <button id="hammerLoad">Load from Hammer</button>
+ <button id="hammerSave">Save VMF</button>
+ <button id="hammerOpen">Open in Hammer</button>
+ <span class="hint">click=select · LEFT-drag=orbit · RIGHT-drag=pan · wheel=zoom · WASD/arrows nudge · R/F up/down · Q/E rotate · X/Y/Z + &minus;/+ </span>
+ <span id="status" class="hint"></span>
+</div>
+<canvas id="c"></canvas>
+<script src="/editor3d.js"></script>
+</body></html>
