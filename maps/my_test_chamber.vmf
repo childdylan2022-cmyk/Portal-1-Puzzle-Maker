@@ -1,0 +1,1364 @@
+versioninfo
+{
+	"editorversion" "400"
+	"editorbuild" "5304"
+	"mapversion" "1"
+	"formatversion" "100"
+	"prefab" "0"
+}
+visgroups
+{
+}
+viewsettings
+{
+	"bSnapToGrid" "1"
+	"bShowGrid" "1"
+	"bShowLogicalGrid" "0"
+	"nGridSpacing" "16"
+	"bShow3DGrid" "0"
+}
+world
+{
+	"id" "1"
+	"mapversion" "1"
+	"classname" "worldspawn"
+	"detailmaterial" "detail/detailsprites"
+	"detailvbsp" "detail.vbsp"
+	"maxpropscreenwidth" "-1"
+	"skyname" "sky_blank"
+	"solid"
+	{
+		"id" "10"
+		"side"
+		{
+			"id" "11"
+			"plane" "(-1024 -768 0) (1024 768 0) (1024 -768 0)"
+			"material" "concrete/concrete_modular_floor001a"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 -1 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		"side"
+		{
+			"id" "12"
+			"plane" "(-1024 768 -16) (1024 -768 -16) (1024 768 -16)"
+			"material" "concrete/concrete_modular_floor001a"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 -1 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		"side"
+		{
+			"id" "13"
+			"plane" "(1024 -768 -16) (1024 768 0) (1024 768 -16)"
+			"material" "concrete/concrete_modular_floor001a"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		"side"
+		{
+			"id" "14"
+			"plane" "(-1024 -768 -16) (-1024 768 0) (-1024 -768 0)"
+			"material" "concrete/concrete_modular_floor001a"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		"side"
+		{
+			"id" "15"
+			"plane" "(-1024 768 -16) (1024 768 0) (-1024 768 0)"
+			"material" "concrete/concrete_modular_floor001a"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		"side"
+		{
+			"id" "16"
+			"plane" "(-1024 -768 -16) (1024 -768 0) (1024 -768 -16)"
+			"material" "concrete/concrete_modular_floor001a"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+	}
+	"solid"
+	{
+		"id" "20"
+		"side"
+		{
+			"id" "21"
+			"plane" "(-1024 -768 272) (1024 768 272) (1024 -768 272)"
+			"material" "concrete/concrete_modular_ceiling001a"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 -1 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		"side"
+		{
+			"id" "22"
+			"plane" "(-1024 768 256) (1024 -768 256) (1024 768 256)"
+			"material" "concrete/concrete_modular_ceiling001a"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 -1 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		"side"
+		{
+			"id" "23"
+			"plane" "(1024 -768 256) (1024 768 272) (1024 768 256)"
+			"material" "concrete/concrete_modular_ceiling001a"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		"side"
+		{
+			"id" "24"
+			"plane" "(-1024 -768 256) (-1024 768 272) (-1024 -768 272)"
+			"material" "concrete/concrete_modular_ceiling001a"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		"side"
+		{
+			"id" "25"
+			"plane" "(-1024 768 256) (1024 768 272) (-1024 768 272)"
+			"material" "concrete/concrete_modular_ceiling001a"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		"side"
+		{
+			"id" "26"
+			"plane" "(-1024 -768 256) (1024 -768 272) (1024 -768 256)"
+			"material" "concrete/concrete_modular_ceiling001a"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+	}
+	"solid"
+	{
+		"id" "30"
+		"side"
+		{
+			"id" "31"
+			"plane" "(-1040 -784 256) (-1024 784 256) (-1024 -784 256)"
+			"material" "concrete/concrete_modular_wall001a"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 -1 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		"side"
+		{
+			"id" "32"
+			"plane" "(-1040 784 0) (-1024 -784 0) (-1024 784 0)"
+			"material" "concrete/concrete_modular_wall001a"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 -1 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		"side"
+		{
+			"id" "33"
+			"plane" "(-1024 -784 0) (-1024 784 256) (-1024 784 0)"
+			"material" "concrete/concrete_modular_wall001a"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		"side"
+		{
+			"id" "34"
+			"plane" "(-1040 -784 0) (-1040 784 256) (-1040 -784 256)"
+			"material" "concrete/concrete_modular_wall001a"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		"side"
+		{
+			"id" "35"
+			"plane" "(-1040 784 0) (-1024 784 256) (-1040 784 256)"
+			"material" "concrete/concrete_modular_wall001a"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		"side"
+		{
+			"id" "36"
+			"plane" "(-1040 -784 0) (-1024 -784 256) (-1024 -784 0)"
+			"material" "concrete/concrete_modular_wall001a"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+	}
+	"solid"
+	{
+		"id" "40"
+		"side"
+		{
+			"id" "41"
+			"plane" "(1024 -784 256) (1040 784 256) (1040 -784 256)"
+			"material" "concrete/concrete_modular_wall001a"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 -1 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		"side"
+		{
+			"id" "42"
+			"plane" "(1024 784 0) (1040 -784 0) (1040 784 0)"
+			"material" "concrete/concrete_modular_wall001a"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 -1 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		"side"
+		{
+			"id" "43"
+			"plane" "(1040 -784 0) (1040 784 256) (1040 784 0)"
+			"material" "concrete/concrete_modular_wall001a"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		"side"
+		{
+			"id" "44"
+			"plane" "(1024 -784 0) (1024 784 256) (1024 -784 256)"
+			"material" "concrete/concrete_modular_wall001a"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		"side"
+		{
+			"id" "45"
+			"plane" "(1024 784 0) (1040 784 256) (1024 784 256)"
+			"material" "concrete/concrete_modular_wall001a"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		"side"
+		{
+			"id" "46"
+			"plane" "(1024 -784 0) (1040 -784 256) (1040 -784 0)"
+			"material" "concrete/concrete_modular_wall001a"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+	}
+	"solid"
+	{
+		"id" "50"
+		"side"
+		{
+			"id" "51"
+			"plane" "(-1024 -784 256) (1024 -768 256) (1024 -784 256)"
+			"material" "concrete/concrete_modular_wall001a"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 -1 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		"side"
+		{
+			"id" "52"
+			"plane" "(-1024 -768 0) (1024 -784 0) (1024 -768 0)"
+			"material" "concrete/concrete_modular_wall001a"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 -1 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		"side"
+		{
+			"id" "53"
+			"plane" "(1024 -784 0) (1024 -768 256) (1024 -768 0)"
+			"material" "concrete/concrete_modular_wall001a"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		"side"
+		{
+			"id" "54"
+			"plane" "(-1024 -784 0) (-1024 -768 256) (-1024 -784 256)"
+			"material" "concrete/concrete_modular_wall001a"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		"side"
+		{
+			"id" "55"
+			"plane" "(-1024 -768 0) (1024 -768 256) (-1024 -768 256)"
+			"material" "concrete/concrete_modular_wall001a"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		"side"
+		{
+			"id" "56"
+			"plane" "(-1024 -784 0) (1024 -784 256) (1024 -784 0)"
+			"material" "concrete/concrete_modular_wall001a"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+	}
+	"solid"
+	{
+		"id" "60"
+		"side"
+		{
+			"id" "61"
+			"plane" "(-1024 768 256) (1024 784 256) (1024 768 256)"
+			"material" "concrete/concrete_modular_wall001a"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 -1 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		"side"
+		{
+			"id" "62"
+			"plane" "(-1024 784 0) (1024 768 0) (1024 784 0)"
+			"material" "concrete/concrete_modular_wall001a"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 -1 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		"side"
+		{
+			"id" "63"
+			"plane" "(1024 768 0) (1024 784 256) (1024 784 0)"
+			"material" "concrete/concrete_modular_wall001a"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		"side"
+		{
+			"id" "64"
+			"plane" "(-1024 768 0) (-1024 784 256) (-1024 768 256)"
+			"material" "concrete/concrete_modular_wall001a"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		"side"
+		{
+			"id" "65"
+			"plane" "(-1024 784 0) (1024 784 256) (-1024 784 256)"
+			"material" "concrete/concrete_modular_wall001a"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		"side"
+		{
+			"id" "66"
+			"plane" "(-1024 768 0) (1024 768 256) (1024 768 0)"
+			"material" "concrete/concrete_modular_wall001a"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+	}
+	"solid"
+	{
+		"id" "120"
+		"side"
+		{
+			"id" "121"
+			"plane" "(-512 -256 256) (-384 -128 256) (-384 -256 256)"
+			"material" "concrete/concrete_modular_wall001a"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 -1 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		"side"
+		{
+			"id" "122"
+			"plane" "(-512 -128 0) (-384 -256 0) (-384 -128 0)"
+			"material" "concrete/concrete_modular_wall001a"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 -1 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		"side"
+		{
+			"id" "123"
+			"plane" "(-384 -256 0) (-384 -128 256) (-384 -128 0)"
+			"material" "concrete/concrete_modular_wall001a"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		"side"
+		{
+			"id" "124"
+			"plane" "(-512 -256 0) (-512 -128 256) (-512 -256 256)"
+			"material" "concrete/concrete_modular_wall001a"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		"side"
+		{
+			"id" "125"
+			"plane" "(-512 -128 0) (-384 -128 256) (-512 -128 256)"
+			"material" "concrete/concrete_modular_wall001a"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		"side"
+		{
+			"id" "126"
+			"plane" "(-512 -256 0) (-384 -256 256) (-384 -256 0)"
+			"material" "concrete/concrete_modular_wall001a"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+	}
+	"solid"
+	{
+		"id" "130"
+		"side"
+		{
+			"id" "131"
+			"plane" "(-256 -256 256) (-128 -128 256) (-128 -256 256)"
+			"material" "metal/metalwall061f"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 -1 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		"side"
+		{
+			"id" "132"
+			"plane" "(-256 -128 0) (-128 -256 0) (-128 -128 0)"
+			"material" "metal/metalwall061f"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 -1 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		"side"
+		{
+			"id" "133"
+			"plane" "(-128 -256 0) (-128 -128 256) (-128 -128 0)"
+			"material" "metal/metalwall061f"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		"side"
+		{
+			"id" "134"
+			"plane" "(-256 -256 0) (-256 -128 256) (-256 -256 256)"
+			"material" "metal/metalwall061f"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		"side"
+		{
+			"id" "135"
+			"plane" "(-256 -128 0) (-128 -128 256) (-256 -128 256)"
+			"material" "metal/metalwall061f"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		"side"
+		{
+			"id" "136"
+			"plane" "(-256 -256 0) (-128 -256 256) (-128 -256 0)"
+			"material" "metal/metalwall061f"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+	}
+}
+entity
+{
+	"id" "1001"
+	"classname" "light"
+	"origin" "-512 -384 224"
+	"_light" "255 255 255 70"
+	"_distance" "0"
+}
+entity
+{
+	"id" "1002"
+	"classname" "light"
+	"origin" "512 -384 224"
+	"_light" "255 255 255 70"
+	"_distance" "0"
+}
+entity
+{
+	"id" "1003"
+	"classname" "light"
+	"origin" "-512 384 224"
+	"_light" "255 255 255 70"
+	"_distance" "0"
+}
+entity
+{
+	"id" "1004"
+	"classname" "light"
+	"origin" "512 384 224"
+	"_light" "255 255 255 70"
+	"_distance" "0"
+}
+entity
+{
+	"id" "1005"
+	"classname" "info_player_start"
+	"origin" "-704 448 16"
+	"angles" "0 0 0"
+}
+entity
+{
+	"id" "1006"
+	"classname" "weapon_portalgun"
+	"targetname" "ppm_gun"
+	"origin" "-704 448 16"
+	"angles" "0 0 0"
+	"CanFirePortal1" "1"
+	"CanFirePortal2" "1"
+}
+entity
+{
+	"id" "1007"
+	"classname" "point_template"
+	"targetname" "ppm_gun_template"
+	"Template01" "ppm_gun"
+}
+entity
+{
+	"id" "1008"
+	"classname" "logic_auto"
+	"OnNewGame" "ppm_gun_template,ForceSpawn,,0,-1"
+}
+entity
+{
+	"id" "1009"
+	"classname" "prop_physics"
+	"targetname" "box"
+	"model" "models/props/metal_box.mdl"
+	"origin" "-448 448 40"
+	"angles" "0 0 0"
+	"spawnflags" "256"
+	"skin" "0"
+	"physdamagescale" "0.1"
+	"massScale" "0"
+	"inertiaScale" "1.0"
+	"fadescale" "1"
+	"fademindist" "-1"
+	"fademaxdist" "0"
+	"damagetoenablemotion" "0"
+	"forcetoenablemotion" "0"
+	"pressuredelay" "0"
+}
+entity
+{
+	"id" "1010"
+	"classname" "prop_static"
+	"model" "models/props/button_base_reference.mdl"
+	"origin" "-64 448 0"
+	"angles" "0 270 0"
+	"solid" "0"
+}
+entity
+{
+	"id" "1011"
+	"classname" "prop_dynamic"
+	"targetname" "btn_5_top"
+	"parentname" "btn_5_pad"
+	"model" "models/props/button_top_reference.mdl"
+	"origin" "-64 448 2"
+	"angles" "0 270 0"
+	"skin" "0"
+	"solid" "6"
+	"SetBodyGroup" "0"
+	"MinAnimTime" "5"
+	"MaxAnimTime" "10"
+}
+entity
+{
+	"id" "1012"
+	"classname" "trigger_multiple"
+	"targetname" "btn_5_trig"
+	"origin" "-64 448 16"
+	"StartDisabled" "0"
+	"spawnflags" "8"
+	"wait" "0"
+	"OnStartTouch" "btn_5_pad,Open,,0,-1"
+	"OnEndTouch" "btn_5_pad,Close,,0,-1"
+	"OnEndTouchAll" "btn_5_pad,Close,,0,-1"
+	"solid"
+	{
+		"id" "201"
+		"side"
+		{
+			"id" "202"
+			"plane" "(-88 424 24) (-40 472 24) (-40 424 24)"
+			"material" "tools/toolsnodraw"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 -1 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		"side"
+		{
+			"id" "203"
+			"plane" "(-88 472 8) (-40 424 8) (-40 472 8)"
+			"material" "tools/toolsnodraw"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 -1 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		"side"
+		{
+			"id" "204"
+			"plane" "(-40 424 8) (-40 472 24) (-40 472 8)"
+			"material" "tools/toolsnodraw"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		"side"
+		{
+			"id" "205"
+			"plane" "(-88 424 8) (-88 472 24) (-88 424 24)"
+			"material" "tools/toolsnodraw"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		"side"
+		{
+			"id" "206"
+			"plane" "(-88 472 8) (-40 472 24) (-88 472 24)"
+			"material" "tools/toolsnodraw"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		"side"
+		{
+			"id" "207"
+			"plane" "(-88 424 8) (-40 424 24) (-40 424 8)"
+			"material" "tools/toolsnodraw"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+	}
+}
+entity
+{
+	"id" "1013"
+	"classname" "func_door"
+	"targetname" "btn_5_pad"
+	"origin" "-64 448 16"
+	"movedir" "90 0 0"
+	"speed" "25"
+	"wait" "-1"
+	"lip" "0"
+	"OnOpen" "door_4_left,Open,,0,-1"
+	"OnClose" "door_4_left,Close,,0,-1"
+	"solid"
+	{
+		"id" "200"
+		"side"
+		{
+			"id" "201"
+			"plane" "(-88 424 8) (-40 472 8) (-40 424 8)"
+			"material" "tools/toolsnodraw"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 -1 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		"side"
+		{
+			"id" "202"
+			"plane" "(-88 472 0) (-40 424 0) (-40 472 0)"
+			"material" "tools/toolsnodraw"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 -1 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		"side"
+		{
+			"id" "203"
+			"plane" "(-40 424 0) (-40 472 8) (-40 472 0)"
+			"material" "tools/toolsnodraw"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		"side"
+		{
+			"id" "204"
+			"plane" "(-88 424 0) (-88 472 8) (-88 424 8)"
+			"material" "tools/toolsnodraw"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		"side"
+		{
+			"id" "205"
+			"plane" "(-88 472 0) (-40 472 8) (-88 472 8)"
+			"material" "tools/toolsnodraw"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		"side"
+		{
+			"id" "206"
+			"plane" "(-88 424 0) (-40 424 8) (-40 424 0)"
+			"material" "tools/toolsnodraw"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+	}
+}
+entity
+{
+	"id" "1014"
+	"classname" "func_door"
+	"targetname" "door_4_left"
+	"origin" "162 448 52"
+	"movedir" "0 180 0"
+	"speed" "250"
+	"wait" "-1"
+	"lip" "12"
+	"noise2" "Doors.FullClose8"
+	"spawnflags" "0"
+	"OnOpen" "door_4_right,Open,,0,-1"
+	"OnClose" "door_4_right,Close,,0,-1"
+	"solid"
+	{
+		"id" "180"
+		"side"
+		{
+			"id" "181"
+			"plane" "(132 444 104) (192 452 104) (192 444 104)"
+			"material" "tools/toolsnodraw"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 -1 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		"side"
+		{
+			"id" "182"
+			"plane" "(132 452 0) (192 444 0) (192 452 0)"
+			"material" "tools/toolsnodraw"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 -1 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		"side"
+		{
+			"id" "183"
+			"plane" "(192 444 0) (192 452 104) (192 452 0)"
+			"material" "tools/toolsnodraw"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		"side"
+		{
+			"id" "184"
+			"plane" "(132 444 0) (132 452 104) (132 444 104)"
+			"material" "tools/toolsnodraw"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		"side"
+		{
+			"id" "185"
+			"plane" "(132 452 0) (192 452 104) (132 452 104)"
+			"material" "tools/toolsnodraw"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		"side"
+		{
+			"id" "186"
+			"plane" "(132 444 0) (192 444 104) (192 444 0)"
+			"material" "tools/toolsnodraw"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+	}
+}
+entity
+{
+	"id" "1015"
+	"classname" "func_door"
+	"targetname" "door_4_right"
+	"origin" "222 448 52"
+	"movedir" "0 0 0"
+	"speed" "250"
+	"wait" "-1"
+	"lip" "12"
+	"noise2" "Doors.FullClose8"
+	"spawnflags" "0"
+	"solid"
+	{
+		"id" "182"
+		"side"
+		{
+			"id" "183"
+			"plane" "(192 444 104) (252 452 104) (252 444 104)"
+			"material" "tools/toolsnodraw"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 -1 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		"side"
+		{
+			"id" "184"
+			"plane" "(192 452 0) (252 444 0) (252 452 0)"
+			"material" "tools/toolsnodraw"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 -1 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		"side"
+		{
+			"id" "185"
+			"plane" "(252 444 0) (252 452 104) (252 452 0)"
+			"material" "tools/toolsnodraw"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		"side"
+		{
+			"id" "186"
+			"plane" "(192 444 0) (192 452 104) (192 444 104)"
+			"material" "tools/toolsnodraw"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		"side"
+		{
+			"id" "187"
+			"plane" "(192 452 0) (252 452 104) (192 452 104)"
+			"material" "tools/toolsnodraw"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		"side"
+		{
+			"id" "188"
+			"plane" "(192 444 0) (252 444 104) (252 444 0)"
+			"material" "tools/toolsnodraw"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+	}
+}
+entity
+{
+	"id" "1016"
+	"classname" "prop_dynamic"
+	"parentname" "door_4_right"
+	"model" "models/props/door_01_lftdoor_reference.mdl"
+	"targetname" "door_4_model_a"
+	"origin" "192 448 0"
+	"angles" "0 270 0"
+	"skin" "0"
+	"solid" "6"
+}
+entity
+{
+	"id" "1017"
+	"classname" "prop_dynamic"
+	"parentname" "door_4_left"
+	"model" "models/props/door_01_rtdoor_reference.mdl"
+	"targetname" "door_4_model_b"
+	"origin" "192 448 0"
+	"angles" "0 270 0"
+	"skin" "0"
+	"solid" "6"
+}
+entity
+{
+	"id" "1018"
+	"classname" "prop_static"
+	"model" "models/props/door_01_frame_reference.mdl"
+	"origin" "192 448 0"
+	"angles" "0 270 0"
+	"solid" "6"
+}
+entity
+{
+	"id" "1019"
+	"classname" "func_door"
+	"targetname" "exit_door_left"
+	"origin" "546 448 52"
+	"movedir" "0 180 0"
+	"speed" "250"
+	"wait" "-1"
+	"lip" "12"
+	"noise2" "Doors.FullClose8"
+	"spawnflags" "0"
+	"OnOpen" "exit_door_right,Open,,0,-1"
+	"OnClose" "exit_door_right,Close,,0,-1"
+	"solid"
+	{
+		"id" "240"
+		"side"
+		{
+			"id" "241"
+			"plane" "(516 444 104) (576 452 104) (576 444 104)"
+			"material" "tools/toolsnodraw"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 -1 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		"side"
+		{
+			"id" "242"
+			"plane" "(516 452 0) (576 444 0) (576 452 0)"
+			"material" "tools/toolsnodraw"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 -1 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		"side"
+		{
+			"id" "243"
+			"plane" "(576 444 0) (576 452 104) (576 452 0)"
+			"material" "tools/toolsnodraw"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		"side"
+		{
+			"id" "244"
+			"plane" "(516 444 0) (516 452 104) (516 444 104)"
+			"material" "tools/toolsnodraw"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		"side"
+		{
+			"id" "245"
+			"plane" "(516 452 0) (576 452 104) (516 452 104)"
+			"material" "tools/toolsnodraw"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		"side"
+		{
+			"id" "246"
+			"plane" "(516 444 0) (576 444 104) (576 444 0)"
+			"material" "tools/toolsnodraw"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+	}
+}
+entity
+{
+	"id" "1020"
+	"classname" "func_door"
+	"targetname" "exit_door_right"
+	"origin" "606 448 52"
+	"movedir" "0 0 0"
+	"speed" "250"
+	"wait" "-1"
+	"lip" "12"
+	"noise2" "Doors.FullClose8"
+	"spawnflags" "0"
+	"solid"
+	{
+		"id" "242"
+		"side"
+		{
+			"id" "243"
+			"plane" "(576 444 104) (636 452 104) (636 444 104)"
+			"material" "tools/toolsnodraw"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 -1 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		"side"
+		{
+			"id" "244"
+			"plane" "(576 452 0) (636 444 0) (636 452 0)"
+			"material" "tools/toolsnodraw"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 -1 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		"side"
+		{
+			"id" "245"
+			"plane" "(636 444 0) (636 452 104) (636 452 0)"
+			"material" "tools/toolsnodraw"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		"side"
+		{
+			"id" "246"
+			"plane" "(576 444 0) (576 452 104) (576 444 104)"
+			"material" "tools/toolsnodraw"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		"side"
+		{
+			"id" "247"
+			"plane" "(576 452 0) (636 452 104) (576 452 104)"
+			"material" "tools/toolsnodraw"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		"side"
+		{
+			"id" "248"
+			"plane" "(576 444 0) (636 444 104) (636 444 0)"
+			"material" "tools/toolsnodraw"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+	}
+}
+entity
+{
+	"id" "1021"
+	"classname" "prop_dynamic"
+	"parentname" "exit_door_right"
+	"model" "models/props/door_01_lftdoor_reference.mdl"
+	"targetname" "exit_door_model_a"
+	"origin" "576 448 0"
+	"angles" "0 270 0"
+	"skin" "0"
+	"solid" "6"
+}
+entity
+{
+	"id" "1022"
+	"classname" "prop_dynamic"
+	"parentname" "exit_door_left"
+	"model" "models/props/door_01_rtdoor_reference.mdl"
+	"targetname" "exit_door_model_b"
+	"origin" "576 448 0"
+	"angles" "0 270 0"
+	"skin" "0"
+	"solid" "6"
+}
+entity
+{
+	"id" "1023"
+	"classname" "prop_static"
+	"model" "models/props/door_01_frame_reference.mdl"
+	"origin" "576 448 0"
+	"angles" "0 270 0"
+	"solid" "6"
+}
+entity
+{
+	"id" "1024"
+	"classname" "trigger_multiple"
+	"targetname" "exit_trig"
+	"spawnflags" "1"
+	"OnTrigger" "exit_door,Open,,0,-1"
+	"OnTrigger" "exit_cmd,Command,disconnect,1,-1"
+	"solid"
+	{
+		"id" "242"
+		"side"
+		{
+			"id" "243"
+			"plane" "(392 392 96) (504 504 96) (504 392 96)"
+			"material" "tools/toolsnodraw"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 -1 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		"side"
+		{
+			"id" "244"
+			"plane" "(392 504 0) (504 392 0) (504 504 0)"
+			"material" "tools/toolsnodraw"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 -1 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		"side"
+		{
+			"id" "245"
+			"plane" "(504 392 0) (504 504 96) (504 504 0)"
+			"material" "tools/toolsnodraw"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		"side"
+		{
+			"id" "246"
+			"plane" "(392 392 0) (392 504 96) (392 392 96)"
+			"material" "tools/toolsnodraw"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		"side"
+		{
+			"id" "247"
+			"plane" "(392 504 0) (504 504 96) (392 504 96)"
+			"material" "tools/toolsnodraw"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		"side"
+		{
+			"id" "248"
+			"plane" "(392 392 0) (504 392 96) (504 392 0)"
+			"material" "tools/toolsnodraw"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+	}
+}
+entity
+{
+	"id" "1025"
+	"classname" "point_clientcommand"
+	"targetname" "exit_cmd"
+}
+entity
+{
+	"id" "1026"
+	"classname" "light"
+	"origin" "-704 -448 220"
+	"_light" "255 255 255 120"
+	"_distance" "0"
+}
+entity
+{
+	"id" "1027"
+	"classname" "light"
+	"origin" "704 -448 220"
+	"_light" "255 255 255 120"
+	"_distance" "0"
+}
